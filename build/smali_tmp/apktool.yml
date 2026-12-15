@@ -1,0 +1,19 @@
+version: 3.0.3-dirty
+apkFileName: unaligned.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 21
+  targetSdkVersion: 33
+versionInfo:
+  versionCode: 1
+  versionName: 1.0.0
+resourcesInfo:
+  packageId: 127
+doNotCompress:
+- arsc
+- png
+- assets/4
+- assets/5
+- assets/dataIGP
